@@ -1,0 +1,25 @@
+
+
+
+.card-img{
+    width:200px;
+    margin-right:50px;
+}
+
+.card{
+    display:flex;
+    padding:20px;
+    margin:40px;
+    justify-content:space-around;
+    background-color:#ff758f;
+    width:500px;
+    margin:20px auto;
+    text-align:center;
+    color:#2b2839;
+    border-bottom:10px solid  #ff4d6d;
+
+}
+
+body{
+    font-family: 'garamond', serif;
+}
